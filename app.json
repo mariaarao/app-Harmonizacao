@@ -1,0 +1,19 @@
+{
+    "expo": {
+        "name": "Áurea",
+        "slug": "aurea",
+        "plugins": [
+            [
+                "expo-image-picker",
+                {
+                    "cameraPermission": "Capturar fotos de demonstração",
+                    "photosPermission": "Selecionar fotos de demonstração",
+                    "microphonePermission": false
+                }
+            ]
+        ],
+        "web": {
+            "bundler": "metro"
+        }
+    }
+}
